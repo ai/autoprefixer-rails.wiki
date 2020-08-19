@@ -8,6 +8,6 @@ I know it is always hard to hear when your favorite dependency was deprecated. U
 
 1. The best option is to migrate to the Node.js frontend build system. Here is a good guide: [Part 1](https://evilmartians.com/chronicles/evil-front-part-1), [Part 2](https://evilmartians.com/chronicles/evil-front-part-2), [Part 3](https://evilmartians.com/chronicles/evil-front-part-3).
 2. If you have a legacy project, you can write a small Node.js script with `postcss` and `autoprefixer` and call it on CSS files after Sprockets build.
-3. If you have enough motivation and free time, you can take [a project maintaince](https://github.com/ai/autoprefixer-rails/issues/168). Be ready, that JS bundling and JS—Ruby bring will break on every dependencies update. For instance, even I didn’t find a time to implement all Node.js’s Autoprefixer features in Ruby port.
+3. If you have enough motivation and free time, you can take [a project maintenance](https://github.com/ai/autoprefixer-rails/issues/168). Be ready, that JS bundling and JS—Ruby bring will break on every dependencies update. For instance, even I didn’t find a time to implement all Node.js’s Autoprefixer features in Ruby port.
 
 You can support Autoprefixer and PostCSS development at [out OpenCollective](https://opencollective.com/postcss/).

@@ -1,5 +1,7 @@
 # Autoprefixer Rails was Deprecated
 
+**We're currently working on getting this gem undeprecated, see PR #176 #177 for more info.**
+
 It means that if you use `autoprefixer-rails` gem, you will not have the next `10.x` major release.
 
 I know it is always hard to hear when your favorite dependency was deprecated. Unfortunately, we have too many open source projects to maintain and Autoprefixer Rails requires a lot of work in JS—Ruby bridge and not enough users.
